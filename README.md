@@ -7,13 +7,13 @@ Use these three plain-text feeds to monitor or block network traffic on Sophos F
 
 ## Feed URLs
 
-Copy the full URL from the last column into **External URL**. Each file contains one indicator per line. Counts are from [feed revision 213b4ac](https://github.com/TheLuBu/sophos-threat-feeds/tree/213b4ac0892edbdefcce930523a811d785ad19f6).
+Copy the full URL from the last column into **External URL**. Each file contains one indicator per line. Counts are from [feed revision 721facc](https://github.com/TheLuBu/sophos-threat-feeds/tree/721facc4e3885e34f6bf585931c4da564e4af24c).
 
 | Indicator type in Sophos | Entries at that revision | External URL |
 | --- | ---: | --- |
-| IPv4 address | 117 | `https://raw.githubusercontent.com/TheLuBu/sophos-threat-feeds/main/nemesiis-ipv4.txt` |
+| IPv4 address | 123 | `https://raw.githubusercontent.com/TheLuBu/sophos-threat-feeds/main/nemesiis-ipv4.txt` |
 | Domain | 20 | `https://raw.githubusercontent.com/TheLuBu/sophos-threat-feeds/main/nemesiis-domains.txt` |
-| URL | 261 | `https://raw.githubusercontent.com/TheLuBu/sophos-threat-feeds/main/nemesiis-urls.txt` |
+| URL | 272 | `https://raw.githubusercontent.com/TheLuBu/sophos-threat-feeds/main/nemesiis-urls.txt` |
 
 ## Configure Sophos Firewall
 
@@ -31,6 +31,8 @@ For HTTPS indicators that specify a path, the firewall needs TLS decryption on t
 The initial import selected public IPv4 addresses, domain names, and complete HTTP(S) URLs from the SophosLabs CSV. It removed duplicate entries and preserved URL paths and query strings so a listed file on a shared host could be matched individually. File hashes, filenames, and command lines remain available in the original dataset. [SophosLabs source CSV at import](https://github.com/sophoslabs/IoCs/blob/90fa8b34351881764ed3fe5c3557f3a609efd8da/NemesIIS_IOCs_Dec2026.csv)
 
 The initial IPv4 list contained 103 entries. A later repository update added 14. Consult the history when attribution matters or when reviewing a block. [Initial import](https://github.com/TheLuBu/sophos-threat-feeds/commit/6a7bba6) · [IPv4 update](https://github.com/TheLuBu/sophos-threat-feeds/commit/213b4ac0892edbdefcce930523a811d785ad19f6)
+
+The December 15, 2026 refresh added 3 IPv4 addresses and 11 unique HTTP(S) URLs. The import skips paths without a scheme and IP/port pairs to preserve the scope of each indicator. [Updated SophosLabs CSV](https://github.com/sophoslabs/IoCs/blob/1ee04312944bb97be6e991126f1966302471159e/NemesIIS_IOCs_Dec2026.csv)
 
 ## Report a correction
 
